@@ -9,15 +9,27 @@
       "nav.process": "Processo",
       "nav.contact": "Contato",
 
-      "hero.badge": "Especialistas em produtos white label",
-      "hero.title": 'Transformamos ideias em <span class="grad">software que escala.</span>',
-      "hero.lead": "A Cardoso Tech Solutions é especialista em produtos white label: criamos plataformas SaaS que empresas e parceiros oferecem com a própria marca. Também desenvolvemos software sob medida e aplicações web para negócios que querem crescer com tecnologia confiável.",
+      "hero.title": "Seu software.<br>Sua marca.",
+      "hero.lead": "A Cardoso Tech cria plataformas SaaS white label que empresas e parceiros oferecem com o próprio nome. Também desenvolvemos software sob medida e aplicações web para negócios que querem crescer com tecnologia confiável.",
       "hero.cta1": "Fale com a gente",
       "hero.cta2": "Conheça nossos produtos",
-      "hero.chip1": "Deploy concluído",
-      "hero.code": '"seu negócio"',
 
-      "services.eyebrow": "O que fazemos",
+      "demo.new": "Novo agendamento",
+      "demo.nav1": "Agenda",
+      "demo.nav2": "Pacientes",
+      "demo.nav3": "Financeiro",
+      "demo.nav4": "Relatórios",
+      "demo.today": "Agenda de hoje",
+      "demo.t1": "Consulta",
+      "demo.t2": "Retorno",
+      "demo.t3": "Avaliação",
+      "demo.ok": "Confirmado",
+      "demo.wait": "Aguardando",
+      "demo.label": "Teste: digite o nome do seu negócio e escolha uma cor.",
+      "demo.ph": "Nome do seu negócio",
+      "demo.colors": "Cor da marca",
+      "demo.hint": "O resto da página também passa a usar a sua cor.",
+
       "services.title": "Do conceito ao produto em produção",
       "services.lead": "Atuamos de ponta a ponta: entendemos o problema, desenhamos a solução e entregamos software pronto para uso real.",
       "services.s1.t": "Software sob medida",
@@ -29,12 +41,26 @@
       "services.s4.t": "Cloud & DevOps",
       "services.s4.d": "Arquitetura em nuvem, CI/CD e monitoramento para aplicações estáveis e escaláveis.",
 
-      "products.eyebrow": "Produtos & projetos",
-      "products.title": "O que estamos construindo",
+      "products.title": "Nossos produtos",
       "products.lead": "Produtos SaaS prontos para escalar e disponíveis em white label: sua marca, suas cores, seu domínio, com a nossa tecnologia por trás.",
       "products.tag.soon": "Em desenvolvimento",
       "products.tag.live": "Entregue",
-      "products.tag.wl": "White label",
+      "products.tag.wl": "white label",
+      "products.tag.online": "No ar",
+      "products.p1.alt": "Painel do Bem te Vi Saúde com agenda do dia, recebimentos e calendário",
+      "products.visit": "Ver em",
+      "products.more": "Mais produtos",
+      "products.p5.s": "Loja virtual e PDV com o mesmo estoque, na marca do lojista.",
+      "products.p3.s": "Cardápio por QR Code, pedidos, mesas e estoque num só sistema.",
+      "products.p4.s": "Venda de ingressos online e check-in por QR Code na portaria.",
+      "products.p2.s": "Sites rápidos e sob medida, com contato direto pelo WhatsApp.",
+      "products.p5.t": "Gestão de lojas & loja virtual",
+      "products.p5.d": "Plataforma para lojistas venderem no balcão e na internet com o mesmo estoque. A loja virtual roda no domínio e com a identidade do lojista, os pedidos online e as vendas do PDV caem no mesmo painel, e o estoque se atualiza sozinho em todos os canais.",
+      "products.p5.f1": "Loja virtual com domínio próprio",
+      "products.p5.f2": "PDV para a loja física",
+      "products.p5.f3": "Estoque unificado entre canais",
+      "products.p5.f4": "Pagamentos, frete e cupons",
+      "products.p5.ideal": "lojas de moda, calçados, cosméticos, presentes e eletrônicos, além de agências e parceiros que querem oferecer e-commerce com a própria marca.",
       "products.ideal": "Ideal para:",
       "products.p1.ideal": "clínicas médicas, odontológicas, de estética, fisioterapia e psicologia, além de redes e franquias.",
       "products.p3.ideal": "restaurantes, bares, lanchonetes, food trucks e redes de franquias de alimentação.",
@@ -64,7 +90,6 @@
       "products.p4.f3": "Check-in por QR Code",
       "products.p4.f4": "Painel de vendas em tempo real",
 
-      "process.eyebrow": "Como trabalhamos",
       "process.title": "Um processo simples e transparente",
       "process.s1.t": "Descoberta",
       "process.s1.d": "Entendemos o seu negócio, objetivos e usuários.",
@@ -81,7 +106,7 @@
       "footer.rights": "Todos os direitos reservados.",
       "footer.privacy": "Política de Privacidade",
 
-      "privacy.back": "← Voltar ao início",
+      "privacy.back": "Voltar ao início",
       "privacy.title": "Política de Privacidade",
       "privacy.updated": "Última atualização: outubro de 2026",
       "privacy.intro": "Esta política descreve como a Cardoso Tech Solutions LTDA (CNPJ 62.015.820/0001-04) trata dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD).",
@@ -105,15 +130,27 @@
       "nav.process": "Process",
       "nav.contact": "Contact",
 
-      "hero.badge": "White label product specialists",
-      "hero.title": 'We turn ideas into <span class="grad">software that scales.</span>',
-      "hero.lead": "Cardoso Tech Solutions specializes in white label products: we build SaaS platforms that companies and partners offer under their own brand. We also develop custom software and web applications for businesses that want to grow with reliable technology.",
+      "hero.title": "Your software.<br>Your brand.",
+      "hero.lead": "Cardoso Tech builds white label SaaS platforms that companies and partners offer under their own name. We also develop custom software and web applications for businesses that want to grow with reliable technology.",
       "hero.cta1": "Get in touch",
       "hero.cta2": "See our products",
-      "hero.chip1": "Deploy succeeded",
-      "hero.code": '"your business"',
 
-      "services.eyebrow": "What we do",
+      "demo.new": "New appointment",
+      "demo.nav1": "Schedule",
+      "demo.nav2": "Patients",
+      "demo.nav3": "Billing",
+      "demo.nav4": "Reports",
+      "demo.today": "Today's schedule",
+      "demo.t1": "Consultation",
+      "demo.t2": "Follow-up",
+      "demo.t3": "Assessment",
+      "demo.ok": "Confirmed",
+      "demo.wait": "Pending",
+      "demo.label": "Try it: type your business name and pick a color.",
+      "demo.ph": "Your business name",
+      "demo.colors": "Brand color",
+      "demo.hint": "The rest of the page switches to your color too.",
+
       "services.title": "From concept to production",
       "services.lead": "We work end to end: we understand the problem, design the solution and ship software ready for real-world use.",
       "services.s1.t": "Custom software",
@@ -125,12 +162,26 @@
       "services.s4.t": "Cloud & DevOps",
       "services.s4.d": "Cloud architecture, CI/CD and monitoring for stable, scalable applications.",
 
-      "products.eyebrow": "Products & projects",
-      "products.title": "What we're building",
+      "products.title": "Our Products",
       "products.lead": "SaaS products built to scale and available as white label: your brand, your colors, your domain, powered by our technology.",
       "products.tag.soon": "In development",
       "products.tag.live": "Delivered",
-      "products.tag.wl": "White label",
+      "products.tag.wl": "white label",
+      "products.tag.online": "Live",
+      "products.p1.alt": "Bem te Vi Saúde dashboard showing today's schedule, payments and calendar",
+      "products.visit": "Visit",
+      "products.more": "More products",
+      "products.p5.s": "Online store and point of sale sharing one inventory, under the retailer's brand.",
+      "products.p3.s": "QR code menu, orders, tables and inventory in one system.",
+      "products.p4.s": "Online ticket sales and QR code check-in at the door.",
+      "products.p2.s": "Fast, custom-built websites with direct WhatsApp contact.",
+      "products.p5.t": "Retail management & online store",
+      "products.p5.d": "A platform for retailers to sell in store and online from the same inventory. The online store runs on the retailer's own domain and branding, online orders and point-of-sale transactions land in the same dashboard, and stock updates automatically across every channel.",
+      "products.p5.f1": "Online store on your own domain",
+      "products.p5.f2": "Point of sale for the physical store",
+      "products.p5.f3": "Inventory synced across channels",
+      "products.p5.f4": "Payments, shipping and coupons",
+      "products.p5.ideal": "fashion, footwear, cosmetics, gift and electronics stores, as well as agencies and partners that want to offer e-commerce under their own brand.",
       "products.ideal": "Ideal for:",
       "products.p1.ideal": "medical, dental, aesthetic, physiotherapy and psychology clinics, as well as clinic chains and franchises.",
       "products.p3.ideal": "restaurants, bars, cafés, food trucks and food franchise chains.",
@@ -160,7 +211,6 @@
       "products.p4.f3": "QR code check-in",
       "products.p4.f4": "Real-time sales dashboard",
 
-      "process.eyebrow": "How we work",
       "process.title": "A simple, transparent process",
       "process.s1.t": "Discovery",
       "process.s1.d": "We learn about your business, goals and users.",
@@ -177,7 +227,7 @@
       "footer.rights": "All rights reserved.",
       "footer.privacy": "Privacy Policy",
 
-      "privacy.back": "← Back to home",
+      "privacy.back": "Back to home",
       "privacy.title": "Privacy Policy",
       "privacy.updated": "Last updated: October 2026",
       "privacy.intro": "This policy describes how Cardoso Tech Solutions LTDA (Brazilian company registration CNPJ 62.015.820/0001-04) handles personal data, in accordance with Brazil's General Data Protection Law (Law No. 13,709/2018 – LGPD).",
@@ -217,10 +267,23 @@
       const v = t[el.dataset.i18nHtml];
       if (v !== undefined) el.innerHTML = v;
     });
+    document.querySelectorAll("[data-i18n-ph]").forEach(el => {
+      const v = t[el.dataset.i18nPh];
+      if (v !== undefined) el.placeholder = v;
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(el => {
+      const v = t[el.dataset.i18nAlt];
+      if (v !== undefined) el.alt = v;
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(el => {
+      const v = t[el.dataset.i18nAria];
+      if (v !== undefined) el.setAttribute("aria-label", v);
+    });
     document.querySelectorAll(".lang-switch button").forEach(b => {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+    document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   }
 
   document.querySelectorAll(".lang-switch button").forEach(b => {
@@ -231,15 +294,4 @@
 
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
-
-  // Reveal on scroll
-  const targets = document.querySelectorAll(".card, .carousel, .steps li, .contact, .section-head");
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    targets.forEach(el => { el.classList.add("reveal"); io.observe(el); });
-  }
 })();

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cardoso Tech Solutions | Software sob medida</title>
   <meta name="description" content="Cardoso Tech Solutions LTDA — especialistas em produtos SaaS white label, software sob medida e aplicações web.">
-  <meta name="theme-color" content="#0B0D17">
+  <meta name="theme-color" content="#EEF0F3">
   <meta property="og:title" content="Cardoso Tech Solutions">
   <meta property="og:description" content="Especialistas em produtos SaaS white label, software sob medida e aplicações web.">
   <meta property="og:type" content="website">
@@ -14,22 +14,19 @@
   <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
-
   <header class="nav">
-    <div class="container nav-inner">
+    <div class="wrap nav-inner">
       <a href="#top" class="brand" aria-label="Cardoso Tech Solutions">
-        <img src="assets/img/logo.svg" alt="" width="34" height="34">
-        <span>Cardoso<b>Tech</b></span>
+        <img src="assets/img/logo.svg" alt="" width="30" height="30">
+        <span>Cardoso Tech</span>
       </a>
       <nav class="nav-links">
-        <a href="#servicos" data-i18n="nav.services">Serviços</a>
         <a href="#produtos" data-i18n="nav.products">Produtos</a>
+        <a href="#servicos" data-i18n="nav.services">Serviços</a>
         <a href="#processo" data-i18n="nav.process">Processo</a>
         <a href="#contato" data-i18n="nav.contact">Contato</a>
       </nav>
@@ -41,213 +38,232 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero container">
+    <!-- Hero: live white label demo -->
+    <section class="hero wrap">
       <div class="hero-text">
-        <span class="badge"><span class="dot"></span><span data-i18n="hero.badge">Especialistas em produtos white label</span></span>
-        <h1 data-i18n-html="hero.title">Transformamos ideias em <span class="grad">software que escala.</span></h1>
-        <p class="lead" data-i18n="hero.lead">A Cardoso Tech Solutions é especialista em produtos white label: criamos plataformas SaaS que empresas e parceiros oferecem com a própria marca. Também desenvolvemos software sob medida e aplicações web para negócios que querem crescer com tecnologia confiável.</p>
+        <h1 data-i18n-html="hero.title">Seu software.<br>Sua marca.</h1>
+        <p class="lead" data-i18n="hero.lead">A Cardoso Tech cria plataformas SaaS white label que empresas e parceiros oferecem com o próprio nome. Também desenvolvemos software sob medida e aplicações web para negócios que querem crescer com tecnologia confiável.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#contato" data-i18n="hero.cta1">Fale com a gente</a>
-          <a class="btn btn-ghost" href="#produtos" data-i18n="hero.cta2">Conheça nossos produtos</a>
+          <a class="btn btn-solid" href="#contato" data-i18n="hero.cta1">Fale com a gente</a>
+          <a class="btn btn-line" href="#produtos" data-i18n="hero.cta2">Conheça nossos produtos</a>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="code-card">
-          <div class="code-top"><i></i><i></i><i></i><span>deploy.ts</span></div>
-<pre><code><span class="k">const</span> project = <span class="k">await</span> cardoso.<span class="f">build</span>({
-  idea:    <span class="s" data-i18n="hero.code">"seu negócio"</span>,
-  stack:   [<span class="s">"web"</span>, <span class="s">"api"</span>, <span class="s">"cloud"</span>],
-  quality: <span class="s">"production-ready"</span>,
-});
 
-<span class="k">await</span> project.<span class="f">launch</span>(); <span class="c">// 🚀</span></code></pre>
+      <div class="demo" data-demo>
+        <div class="app" aria-hidden="true">
+          <div class="app-top">
+            <span class="app-logo" data-demo-initial>C</span>
+            <span class="app-name" data-demo-name>Clínica Vida</span>
+            <span class="app-new" data-i18n="demo.new">Novo agendamento</span>
+          </div>
+          <div class="app-body">
+            <ul class="app-side">
+              <li class="on" data-i18n="demo.nav1">Agenda</li>
+              <li data-i18n="demo.nav2">Pacientes</li>
+              <li data-i18n="demo.nav3">Financeiro</li>
+              <li data-i18n="demo.nav4">Relatórios</li>
+            </ul>
+            <div class="app-main">
+              <div class="app-head">
+                <strong data-i18n="demo.today">Agenda de hoje</strong>
+                <span data-demo-date></span>
+              </div>
+              <ul class="appts">
+                <li><time>09:00</time><span class="who">Ana Souza<small data-i18n="demo.t1">Consulta</small></span><span class="st ok" data-i18n="demo.ok">Confirmado</span></li>
+                <li><time>10:30</time><span class="who">Marcos Lima<small data-i18n="demo.t2">Retorno</small></span><span class="st ok" data-i18n="demo.ok">Confirmado</span></li>
+                <li><time>14:00</time><span class="who">Beatriz Rocha<small data-i18n="demo.t1">Consulta</small></span><span class="st wait" data-i18n="demo.wait">Aguardando</span></li>
+                <li><time>15:30</time><span class="who">João Pedro<small data-i18n="demo.t3">Avaliação</small></span><span class="st ok" data-i18n="demo.ok">Confirmado</span></li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="float-chip chip-a"><span class="ok">●</span> <span data-i18n="hero.chip1">Deploy concluído</span></div>
-        <div class="float-chip chip-b mono">git push → prod</div>
-      </div>
-    </section>
 
-    <!-- Services -->
-    <section id="servicos" class="section container">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="services.eyebrow">O que fazemos</span>
-        <h2 data-i18n="services.title">Do conceito ao produto em produção</h2>
-        <p data-i18n="services.lead">Atuamos de ponta a ponta: entendemos o problema, desenhamos a solução e entregamos software pronto para uso real.</p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div>
-          <h3 data-i18n="services.s1.t">Software sob medida</h3>
-          <p data-i18n="services.s1.d">Sistemas desenvolvidos para o fluxo exato do seu negócio, sem adaptações forçadas.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-          <h3 data-i18n="services.s2.t">Aplicações web</h3>
-          <p data-i18n="services.s2.d">Sites, landing pages e plataformas web rápidas, responsivas e otimizadas para conversão.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg></div>
-          <h3 data-i18n="services.s3.t">Produtos white label</h3>
-          <p data-i18n="services.s3.d">Plataformas SaaS prontas para você oferecer com a sua marca, domínio e identidade visual, sem desenvolver do zero.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18Z"/></svg></div>
-          <h3 data-i18n="services.s4.t">Cloud & DevOps</h3>
-          <p data-i18n="services.s4.d">Arquitetura em nuvem, CI/CD e monitoramento para aplicações estáveis e escaláveis.</p>
-        </article>
+        <div class="controls">
+          <label for="demo-name" data-i18n="demo.label">Teste: digite o nome do seu negócio e escolha uma cor.</label>
+          <div class="controls-row">
+            <input id="demo-name" type="text" maxlength="24" autocomplete="off" spellcheck="false" data-i18n-ph="demo.ph" placeholder="Nome do seu negócio">
+            <div class="swatches" role="radiogroup" data-i18n-aria="demo.colors" aria-label="Cor da marca">
+              <button type="button" role="radio" aria-checked="true" style="--c:#2D3FE0" data-color="#2D3FE0" aria-label="Cobalto"></button>
+              <button type="button" role="radio" aria-checked="false" style="--c:#0B7F6F" data-color="#0B7F6F" aria-label="Verde"></button>
+              <button type="button" role="radio" aria-checked="false" style="--c:#C93F27" data-color="#C93F27" aria-label="Coral"></button>
+              <button type="button" role="radio" aria-checked="false" style="--c:#7B3FB0" data-color="#7B3FB0" aria-label="Ameixa"></button>
+              <button type="button" role="radio" aria-checked="false" style="--c:#2A2E37" data-color="#2A2E37" aria-label="Grafite"></button>
+            </div>
+          </div>
+          <p class="hint" data-i18n="demo.hint">O resto da página também passa a usar a sua cor.</p>
+        </div>
       </div>
     </section>
 
     <!-- Products -->
-    <section id="produtos" class="section container">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="products.eyebrow">Produtos & projetos</span>
-        <h2 data-i18n="products.title">O que estamos construindo</h2>
+    <section id="produtos" class="block wrap">
+      <div class="head">
+        <h2 data-i18n="products.title">Nossos produtos</h2>
         <p data-i18n="products.lead">Produtos SaaS prontos para escalar e disponíveis em white label: sua marca, suas cores, seu domínio, com a nossa tecnologia por trás.</p>
       </div>
 
-      <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Produtos">
-        <div class="car-track" tabindex="0">
-
-          <article class="slide" role="group" aria-roledescription="slide">
-            <div class="slide-body">
-              <div class="slide-tags">
-                <span class="tag tag-soon" data-i18n="products.tag.soon">Em desenvolvimento</span>
-                <span class="tag tag-wl" data-i18n="products.tag.wl">White label</span>
-              </div>
-              <h3 data-i18n="products.p1.t">SaaS de gestão de clínicas</h3>
-              <p data-i18n="products.p1.d">Plataforma completa para clínicas e consultórios organizarem agenda, pacientes e finanças em um só lugar, acessível de qualquer dispositivo. Reduz faltas com confirmações automáticas, centraliza o histórico de cada paciente e dá ao gestor uma visão clara do faturamento.</p>
-              <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p1.ideal">clínicas médicas, odontológicas, de estética, fisioterapia e psicologia, além de redes e franquias.</span></p>
-            </div>
-            <div class="slide-side">
-              <div class="slide-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6.3 5.4 5.4 0 0 1 21.3 12C19 16.6 12 21 12 21Z"/><path d="M8 12h2.5l1.5-2.5 2 5 1.5-2.5H17"/></svg></div>
-              <ul class="features">
-                <li data-i18n="products.p1.f1">Agenda online e confirmação automática</li>
-                <li data-i18n="products.p1.f2">Prontuário eletrônico do paciente</li>
-                <li data-i18n="products.p1.f3">Controle financeiro e relatórios</li>
-                <li data-i18n="products.p1.f4">Multiusuário com controle de acesso</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="slide" role="group" aria-roledescription="slide">
-            <div class="slide-body">
-              <div class="slide-tags">
-                <span class="tag tag-soon" data-i18n="products.tag.soon">Em desenvolvimento</span>
-                <span class="tag tag-wl" data-i18n="products.tag.wl">White label</span>
-              </div>
-              <h3 data-i18n="products.p3.t">Gestão de restaurantes & cardápio online</h3>
-              <p data-i18n="products.p3.d">Sistema para restaurantes, bares e lanchonetes controlarem pedidos, mesas e estoque, com cardápio digital acessível por QR Code. O cliente faz o pedido pelo celular, a cozinha recebe na hora e o caixa fecha sem retrabalho.</p>
-              <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p3.ideal">restaurantes, bares, lanchonetes, food trucks e redes de franquias de alimentação.</span></p>
-            </div>
-            <div class="slide-side">
-              <div class="slide-icon"><svg viewBox="0 0 24 24"><path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2 1.5-3 4-3 7v3h3"/></svg></div>
-              <ul class="features">
-                <li data-i18n="products.p3.f1">Cardápio digital via QR Code</li>
-                <li data-i18n="products.p3.f2">Pedidos por mesa, balcão e delivery</li>
-                <li data-i18n="products.p3.f3">Controle de estoque e caixa</li>
-                <li data-i18n="products.p3.f4">Relatórios de vendas</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="slide" role="group" aria-roledescription="slide">
-            <div class="slide-body">
-              <div class="slide-tags">
-                <span class="tag tag-soon" data-i18n="products.tag.soon">Em desenvolvimento</span>
-                <span class="tag tag-wl" data-i18n="products.tag.wl">White label</span>
-              </div>
-              <h3 data-i18n="products.p4.t">Gestão de eventos & venda de ingressos</h3>
-              <p data-i18n="products.p4.d">Plataforma para produtores criarem eventos, venderem ingressos online e controlarem o acesso do público no dia. Do lançamento do primeiro lote ao check-in na portaria, tudo acompanhado em um único painel.</p>
-              <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p4.ideal">produtores de eventos, casas de show, organizadores de festas, congressos e ticketeiras regionais.</span></p>
-            </div>
-            <div class="slide-side">
-              <div class="slide-icon"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4Z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg></div>
-              <ul class="features">
-                <li data-i18n="products.p4.f1">Página do evento e venda online</li>
-                <li data-i18n="products.p4.f2">Lotes e tipos de ingresso</li>
-                <li data-i18n="products.p4.f3">Check-in por QR Code</li>
-                <li data-i18n="products.p4.f4">Painel de vendas em tempo real</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="slide" role="group" aria-roledescription="slide">
-            <div class="slide-body">
-              <div class="slide-tags">
-                <span class="tag tag-live" data-i18n="products.tag.live">Entregue</span>
-              </div>
-              <h3 data-i18n="products.p2.t">Landing pages & sites institucionais</h3>
-              <p data-i18n="products.p2.d">Páginas modernas e de alta performance para profissionais e pequenos negócios apresentarem seus serviços e captarem clientes. Design sob medida, publicação na nuvem e contato direto pelo WhatsApp.</p>
-              <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p2.ideal">profissionais liberais, prestadores de serviço e pequenos negócios.</span></p>
-            </div>
-            <div class="slide-side">
-              <div class="slide-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h6M7 16h10"/></svg></div>
-              <ul class="features">
-                <li data-i18n="products.p2.f1">Design responsivo</li>
-                <li data-i18n="products.p2.f2">SEO e carregamento rápido</li>
-                <li data-i18n="products.p2.f3">Integração com WhatsApp</li>
-              </ul>
-            </div>
-          </article>
-
+      <article class="featured">
+        <a class="thumb thumb-shot" href="https://bemtevisaude.com.br/" target="_blank" rel="noopener">
+          <img src="assets/img/bemtevi-desktop.webp" width="1389" height="868" loading="lazy" decoding="async"
+               data-i18n-alt="products.p1.alt" alt="Painel do Bem te Vi Saúde com agenda do dia, recebimentos e calendário">
+        </a>
+        <div class="product-text">
+          <p class="status"><span class="dot live"></span><span><span data-i18n="products.tag.online">No ar</span>, <span data-i18n="products.tag.wl">white label</span></span></p>
+          <h3 data-i18n="products.p1.t">SaaS de gestão de clínicas</h3>
+          <p data-i18n="products.p1.d">Plataforma completa para clínicas e consultórios organizarem agenda, pacientes e finanças em um só lugar, acessível de qualquer dispositivo. Reduz faltas com confirmações automáticas, centraliza o histórico de cada paciente e dá ao gestor uma visão clara do faturamento.</p>
+          <ul class="features">
+            <li data-i18n="products.p1.f1">Agenda online e confirmação automática</li>
+            <li data-i18n="products.p1.f2">Prontuário eletrônico do paciente</li>
+            <li data-i18n="products.p1.f3">Controle financeiro e relatórios</li>
+            <li data-i18n="products.p1.f4">Multiusuário com controle de acesso</li>
+          </ul>
+          <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p1.ideal">clínicas médicas, odontológicas, de estética, fisioterapia e psicologia, além de redes e franquias.</span></p>
+          <a class="visit" href="https://bemtevisaude.com.br/" target="_blank" rel="noopener"><span data-i18n="products.visit">Ver em</span> bemtevisaude.com.br</a>
         </div>
+      </article>
 
-        <div class="car-controls">
-          <button type="button" class="car-btn" data-prev aria-label="Anterior / Previous"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
-          <div class="car-dots" role="tablist"></div>
-          <button type="button" class="car-btn" data-next aria-label="Próximo / Next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      <h3 class="more-title" data-i18n="products.more">Mais produtos</h3>
+      <div class="more">
+        <details class="card">
+          <summary>
+            <span class="status"><span class="dot soon"></span><span data-i18n="products.tag.soon">Em desenvolvimento</span></span>
+            <strong data-i18n="products.p5.t">Gestão de lojas & loja virtual</strong>
+            <span class="short" data-i18n="products.p5.s">Loja virtual e PDV com o mesmo estoque, na marca do lojista.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="card-body">
+            <p data-i18n="products.p5.d">Plataforma para lojistas venderem no balcão e na internet com o mesmo estoque. A loja virtual roda no domínio e com a identidade do lojista, os pedidos online e as vendas do PDV caem no mesmo painel, e o estoque se atualiza sozinho em todos os canais.</p>
+            <ul class="features">
+              <li data-i18n="products.p5.f1">Loja virtual com domínio próprio</li>
+              <li data-i18n="products.p5.f2">PDV para a loja física</li>
+              <li data-i18n="products.p5.f3">Estoque unificado entre canais</li>
+              <li data-i18n="products.p5.f4">Pagamentos, frete e cupons</li>
+            </ul>
+            <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p5.ideal">lojas de moda, calçados, cosméticos, presentes e eletrônicos, além de agências e parceiros que querem oferecer e-commerce com a própria marca.</span></p>
+          </div>
+        </details>
+
+        <details class="card">
+          <summary>
+            <span class="status"><span class="dot soon"></span><span data-i18n="products.tag.soon">Em desenvolvimento</span></span>
+            <strong data-i18n="products.p3.t">Gestão de restaurantes & cardápio online</strong>
+            <span class="short" data-i18n="products.p3.s">Cardápio por QR Code, pedidos, mesas e estoque num só sistema.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="card-body">
+            <p data-i18n="products.p3.d">Sistema para restaurantes, bares e lanchonetes controlarem pedidos, mesas e estoque, com cardápio digital acessível por QR Code. O cliente faz o pedido pelo celular, a cozinha recebe na hora e o caixa fecha sem retrabalho.</p>
+            <ul class="features">
+              <li data-i18n="products.p3.f1">Cardápio digital via QR Code</li>
+              <li data-i18n="products.p3.f2">Pedidos por mesa, balcão e delivery</li>
+              <li data-i18n="products.p3.f3">Controle de estoque e caixa</li>
+              <li data-i18n="products.p3.f4">Relatórios de vendas</li>
+            </ul>
+            <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p3.ideal">restaurantes, bares, lanchonetes, food trucks e redes de franquias de alimentação.</span></p>
+          </div>
+        </details>
+
+        <details class="card">
+          <summary>
+            <span class="status"><span class="dot soon"></span><span data-i18n="products.tag.soon">Em desenvolvimento</span></span>
+            <strong data-i18n="products.p4.t">Gestão de eventos & venda de ingressos</strong>
+            <span class="short" data-i18n="products.p4.s">Venda de ingressos online e check-in por QR Code na portaria.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="card-body">
+            <p data-i18n="products.p4.d">Plataforma para produtores criarem eventos, venderem ingressos online e controlarem o acesso do público no dia. Do lançamento do primeiro lote ao check-in na portaria, tudo acompanhado em um único painel.</p>
+            <ul class="features">
+              <li data-i18n="products.p4.f1">Página do evento e venda online</li>
+              <li data-i18n="products.p4.f2">Lotes e tipos de ingresso</li>
+              <li data-i18n="products.p4.f3">Check-in por QR Code</li>
+              <li data-i18n="products.p4.f4">Painel de vendas em tempo real</li>
+            </ul>
+            <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p4.ideal">produtores de eventos, casas de show, organizadores de festas, congressos e ticketeiras regionais.</span></p>
+          </div>
+        </details>
+
+        <details class="card">
+          <summary>
+            <span class="status"><span class="dot live"></span><span data-i18n="products.tag.live">Entregue</span></span>
+            <strong data-i18n="products.p2.t">Landing pages & sites institucionais</strong>
+            <span class="short" data-i18n="products.p2.s">Sites rápidos e sob medida, com contato direto pelo WhatsApp.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="card-body">
+            <p data-i18n="products.p2.d">Páginas modernas e de alta performance para profissionais e pequenos negócios apresentarem seus serviços e captarem clientes. Design sob medida, publicação na nuvem e contato direto pelo WhatsApp.</p>
+            <ul class="features">
+              <li data-i18n="products.p2.f1">Design responsivo</li>
+              <li data-i18n="products.p2.f2">SEO e carregamento rápido</li>
+              <li data-i18n="products.p2.f3">Integração com WhatsApp</li>
+            </ul>
+            <p class="ideal"><strong data-i18n="products.ideal">Ideal para:</strong> <span data-i18n="products.p2.ideal">profissionais liberais, prestadores de serviço e pequenos negócios.</span></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicos" class="block wrap">
+      <div class="head">
+        <h2 data-i18n="services.title">Do conceito ao produto em produção</h2>
+        <p data-i18n="services.lead">Atuamos de ponta a ponta: entendemos o problema, desenhamos a solução e entregamos software pronto para uso real.</p>
+      </div>
+      <div class="services">
+        <div class="svc svc-main">
+          <h3 data-i18n="services.s3.t">Produtos white label</h3>
+          <p data-i18n="services.s3.d">Plataformas SaaS prontas para você oferecer com a sua marca, domínio e identidade visual, sem desenvolver do zero.</p>
+        </div>
+        <div class="svc">
+          <h3 data-i18n="services.s1.t">Software sob medida</h3>
+          <p data-i18n="services.s1.d">Sistemas desenvolvidos para o fluxo exato do seu negócio, sem adaptações forçadas.</p>
+        </div>
+        <div class="svc">
+          <h3 data-i18n="services.s2.t">Aplicações web</h3>
+          <p data-i18n="services.s2.d">Sites, landing pages e plataformas web rápidas, responsivas e otimizadas para conversão.</p>
+        </div>
+        <div class="svc">
+          <h3 data-i18n="services.s4.t">Cloud & DevOps</h3>
+          <p data-i18n="services.s4.d">Arquitetura em nuvem, CI/CD e monitoramento para aplicações estáveis e escaláveis.</p>
         </div>
       </div>
     </section>
 
     <!-- Process -->
-    <section id="processo" class="section container">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="process.eyebrow">Como trabalhamos</span>
+    <section id="processo" class="block wrap">
+      <div class="head">
         <h2 data-i18n="process.title">Um processo simples e transparente</h2>
       </div>
       <ol class="steps">
-        <li><span class="num">01</span><h3 data-i18n="process.s1.t">Descoberta</h3><p data-i18n="process.s1.d">Entendemos o seu negócio, objetivos e usuários.</p></li>
-        <li><span class="num">02</span><h3 data-i18n="process.s2.t">Design</h3><p data-i18n="process.s2.d">Prototipamos a solução e validamos antes de codar.</p></li>
-        <li><span class="num">03</span><h3 data-i18n="process.s3.t">Desenvolvimento</h3><p data-i18n="process.s3.d">Entregas incrementais com qualidade e testes.</p></li>
-        <li><span class="num">04</span><h3 data-i18n="process.s4.t">Lançamento & suporte</h3><p data-i18n="process.s4.d">Publicamos na nuvem e acompanhamos a evolução.</p></li>
+        <li><h3 data-i18n="process.s1.t">Descoberta</h3><p data-i18n="process.s1.d">Entendemos o seu negócio, objetivos e usuários.</p></li>
+        <li><h3 data-i18n="process.s2.t">Design</h3><p data-i18n="process.s2.d">Prototipamos a solução e validamos antes de codar.</p></li>
+        <li><h3 data-i18n="process.s3.t">Desenvolvimento</h3><p data-i18n="process.s3.d">Entregas incrementais com qualidade e testes.</p></li>
+        <li><h3 data-i18n="process.s4.t">Lançamento & suporte</h3><p data-i18n="process.s4.d">Publicamos na nuvem e acompanhamos a evolução.</p></li>
       </ol>
-    </section>
-
-    <!-- Contact -->
-    <section id="contato" class="section container">
-      <div class="contact">
-        <div>
-          <h2 data-i18n="contact.title">Vamos tirar seu projeto do papel?</h2>
-          <p data-i18n="contact.lead">Conte sua ideia. Respondemos rapidamente com os próximos passos.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="https://wa.me/5575991033018" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" class="btn-ico"><path d="M20.5 3.5A11 11 0 0 0 3.3 17.1L2 22l5-1.3A11 11 0 0 0 20.5 3.5ZM12 20a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.5 10.6 10.6 0 0 0 4 3.6c1.5.6 2.1.7 2.8.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.2-.2-.2-.4-.3Z" fill="currentColor" stroke="none"/></svg>
-            WhatsApp (75) 99103-3018
-          </a>
-          <a class="btn btn-ghost" href="mailto:contato@cardosotech.dev.br">contato@cardosotech.dev.br</a>
-        </div>
-      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="brand small">
-        <img src="assets/img/logo.svg" alt="" width="26" height="26">
-        <span>Cardoso<b>Tech</b></span>
+  <!-- Contact + footer -->
+  <footer id="contato" class="end">
+    <div class="wrap">
+      <h2 data-i18n="contact.title">Vamos tirar seu projeto do papel?</h2>
+      <p class="end-lead" data-i18n="contact.lead">Conte sua ideia. Respondemos rapidamente com os próximos passos.</p>
+      <div class="channels">
+        <a class="channel" href="https://wa.me/5575991033018" target="_blank" rel="noopener">
+          <span class="ch-label">WhatsApp</span>
+          <span class="ch-value">(75) 99103-3018</span>
+        </a>
+        <a class="channel" href="mailto:contato@cardosotech.dev.br">
+          <span class="ch-label">E-mail</span>
+          <span class="ch-value">contato@cardosotech.dev.br</span>
+        </a>
       </div>
       <div class="legal">
-        <p><strong>Cardoso Tech Solutions LTDA</strong> · CNPJ 62.015.820/0001-04</p>
-        <p>© <span id="year">2026</span> · <span data-i18n="footer.rights">Todos os direitos reservados.</span> · <a href="/privacidade" data-i18n="footer.privacy">Política de Privacidade</a></p>
+        <p><strong>Cardoso Tech Solutions LTDA</strong><br>CNPJ 62.015.820/0001-04</p>
+        <p>© <span id="year">2026</span> <span data-i18n="footer.rights">Todos os direitos reservados.</span><br><a href="/privacidade" data-i18n="footer.privacy">Política de Privacidade</a></p>
       </div>
     </div>
   </footer>
 
   <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/carousel.js"></script>
+  <script src="assets/js/demo.js"></script>
 </body>
 </html>
